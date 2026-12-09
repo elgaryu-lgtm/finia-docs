@@ -64,7 +64,7 @@ p { margin: 0; }
 }
 .nav .wrap { display: flex; align-items: center; gap: 28px; height: 60px; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 19px; text-decoration: none; letter-spacing: -0.01em; }
-.brand img { width: 30px; height: 30px; border-radius: 7px; }
+.brand img { width: 30px; height: 30px; border-radius: 7px; box-shadow: 0 0 0 1px var(--rule); }
 .nav nav { display: flex; gap: 24px; margin-left: auto; }
 .nav nav a { color: var(--dim); text-decoration: none; font-size: 15px; }
 .nav nav a:hover { color: var(--ink); }
@@ -198,7 +198,7 @@ section { padding: 84px 0; }
 
 /* 收尾 */
 .closing { text-align: center; padding: 96px 0; }
-.closing img { width: 84px; height: 84px; border-radius: 19px; margin: 0 auto 26px; }
+.closing img { width: 84px; height: 84px; border-radius: 19px; margin: 0 auto 26px; box-shadow: 0 0 0 1px var(--rule); }
 .closing h2 { font-size: clamp(32px, 4.6vw, 56px); font-weight: 800; }
 .closing p { color: var(--dim); margin: 14px 0 30px; }
 
