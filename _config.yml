@@ -1,3 +1,5 @@
-title: Finia · 個人記帳 App
-description: Finia App 隱私權政策、使用支援與常見問題
-theme: jekyll-theme-cayman
+title: Finia
+description: Finia — 打一句話，就記好一筆。為台灣使用者做的 iPhone 記帳 App。
+lang: zh-Hant-TW
+exclude:
+  - README.md

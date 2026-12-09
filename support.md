@@ -1,3 +1,8 @@
+---
+layout: default
+title: 使用支援
+---
+
 # Finia 使用支援
 
 歡迎使用 **Finia** — 專為華人設計的個人記帳 App。
